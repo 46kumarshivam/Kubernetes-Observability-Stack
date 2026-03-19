@@ -1,6 +1,7 @@
 ## &#x20;Kubernetes Observability Stack
 
 
+<img width="1536" height="1024" alt="cd4cc385-a657-4dc1-b8f5-cf2bcd67edf3" src="https://github.com/user-attachments/assets/f3b7ae35-00db-47ad-9ba9-4f1873571072" />
 
 ## &#x20;Overview
 
